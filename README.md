@@ -3,7 +3,7 @@
 Este é um projeto pessoal desenvolvido em **Python + Streamlit** com a ideia de criar uma aplicação para registrar e visualizar problemas urbanos (ex.: buracos, iluminação, lixo acumulado).
 
 Atualmente, a aplicação permite:
-- Registrar ocorrências aravés de um formulário 📝
+- Registrar ocorrências através de um formulário 📝
 - Visualizar os registros em um mapa interativo 🗺️
 
 ## 🚀 Próximos Passos
