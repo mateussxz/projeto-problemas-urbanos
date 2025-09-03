@@ -4,11 +4,12 @@ Este é um projeto pessoal desenvolvido em **Python + Streamlit** com a ideia de
 
 Atualmente, a aplicação permite:
 - Registrar ocorrências através de um formulário 📝
+- Visualizar os registros em uma tabela 📋
+- Filtrar registros por **categoria** e **intervalo de datas** 🔎
 - Visualizar os registros em um mapa interativo 🗺️
 
 ## 🚀 Próximos Passos
 - Adicionar upload de fotos
-- Criar filtros por categoria
 - Gerar relatórios estatísticos
 - Pensar em autenticação de usuários
 
