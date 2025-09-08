@@ -4,14 +4,15 @@ Este é um projeto pessoal desenvolvido em **Python + Streamlit** com a ideia de
 
 Atualmente, a aplicação permite:
 - Registrar ocorrências através de um formulário 📝
+- Anexar fotos às ocorrências registradas 📷
 - Visualizar os registros em uma tabela 📋
 - Filtrar registros por **categoria** e **intervalo de datas** 🔎
 - Visualizar os registros em um mapa interativo 🗺️
 
 ## 🚀 Próximos Passos
-- Adicionar upload de fotos
 - Gerar relatórios estatísticos
 - Pensar em autenticação de usuários
+- Melhorar a visualização das fotos no mapa
 
 ## 🔧 Tecnologias Utilizadas
 - Python
