@@ -95,3 +95,6 @@ if not filtrado.empty:
     st_folium(m, width=700, height=500)
 else:
     st.info("Nenhum problema encontrado com os filtros aplicados.")
+
+
+# teste
